@@ -1,0 +1,10 @@
+﻿@{
+    Layout = "_Layout";  // Optional: Use the main layout, if needed
+}
+
+<div class="alert alert-warning">
+    <h3>Form Already Submitted</h3>
+    <p>You have already submitted the form. Please wait for confirmation or make changes if required.</p>
+</div>
+
+<a href="@Url.Action("Index", "Rooms", new { area = "admin" })" class="btn btn-primary">Go Back to Room List</a>
